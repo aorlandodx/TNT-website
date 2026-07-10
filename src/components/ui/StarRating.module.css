@@ -1,0 +1,13 @@
+.rating {
+  display: flex;
+  gap: 0.15rem;
+  font-size: 0.9rem;
+}
+
+.filled {
+  color: var(--tnt-red);
+}
+
+.empty {
+  color: rgba(255, 255, 255, 0.15);
+}
