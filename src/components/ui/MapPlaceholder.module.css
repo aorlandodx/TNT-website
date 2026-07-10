@@ -1,0 +1,44 @@
+.placeholder {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  min-height: 420px;
+  background: var(--tnt-off-white);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem;
+  text-align: center;
+}
+
+.icon {
+  width: 48px;
+  height: 48px;
+  color: var(--tnt-gray);
+}
+
+.text {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  color: #666;
+  max-width: 260px;
+  line-height: 1.5;
+}
+
+.badge {
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--tnt-gray);
+  padding: 0.35rem 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 2px;
+}

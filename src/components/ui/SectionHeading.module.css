@@ -1,0 +1,30 @@
+.heading {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-style: italic;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  line-height: 1.05;
+  text-transform: uppercase;
+  color: var(--tnt-white);
+  margin: 0 0 1.5rem;
+}
+
+.line {
+  display: block;
+}
+
+.highlight {
+  color: var(--tnt-red);
+}
+
+.left {
+  text-align: left;
+}
+
+.center {
+  text-align: center;
+}
+
+.center .line {
+  display: block;
+}

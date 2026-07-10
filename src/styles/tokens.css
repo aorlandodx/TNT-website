@@ -1,0 +1,26 @@
+:root {
+  /* Colores del prototipo */
+  --tnt-red: #e8231a;
+  --tnt-red-dark: #c41e16;
+  --tnt-black: #0f0f0f;
+  --tnt-dark: #1a1a1a;
+  --tnt-dark-card: #2a2a2a;
+  --tnt-gray: #9a9a9a;
+  --tnt-gray-light: #eeeeee;
+  --tnt-off-white: #f5f5f5;
+  --tnt-white: #ffffff;
+  --tnt-red-tint: #fff1ee;
+
+  /* Tipografía */
+  --font-heading: 'Barlow Condensed', 'Akzidenz-Grotesk BQ Condensed', sans-serif;
+  --font-body: 'Work Sans', sans-serif;
+
+  /* Espaciado */
+  --section-padding-y: clamp(4rem, 8vw, 6.5rem);
+  --section-padding-x: clamp(1.25rem, 5vw, 4rem);
+  --container-max: 1200px;
+
+  /* Transiciones */
+  --transition-fast: 0.2s ease;
+  --transition-medium: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
